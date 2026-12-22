@@ -13,6 +13,6 @@ public class Hello : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log("花的故事");
+        Debug.Log("吃屎模拟器");
     }
 }
